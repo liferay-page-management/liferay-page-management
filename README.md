@@ -14,7 +14,7 @@ labels (for example, if the PR needs some frontend review we add the
 The members of the team that manage the repo, are, separated by area of
 knowledge:
 - Backend: [@achaparro][4], [@ruben-pulido][5], [@lfbesada][6], [@javiermoral][8], [@georgel-pop-lr][9].
-- Frontend: [@sandrodw3][11], [@veroglez][12], [@victorg1991][13], [@barbaracabrera][14]*.
+- Frontend: [@sandrodw3][11], [@victorg1991][13], [@barbaracabrera][14]*.
 
 [1]: https://github.com/liferay-page-management/liferay-portal
 [2]: https://liferay.slack.com/archives/CL9RTSZ52
@@ -27,6 +27,5 @@ knowledge:
 [9]: https://github.com/georgel-pop-lr
 [10]: https://github.com/bakayattila
 [11]: https://github.com/sandrodw3
-[12]: https://github.com/veroglez
 [13]: https://github.com/victorg1991
 [14]: https://github.com/barbaracabrera
